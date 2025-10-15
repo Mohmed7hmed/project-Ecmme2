@@ -1,0 +1,347 @@
+/* 
+===== NAVBAR MAIN =====
+.nav {
+  width: 100%;
+  height: 150px;
+  
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.668);
+}  */
+
+/* ===== TOP NAV ===== */
+/* .top-nav {
+  width: 100%;
+  display: flex;
+  background-color: rgb(25, 29, 33);
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+
+}
+
+===== LOGO SECTION =====
+.logo {
+    color: white;
+    font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ebeff4;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.logo svg {
+  font-size: 28px;
+  color: #d9dbdc;
+}
+
+/* ===== SEARCH BOX ===== */
+/* ===== SEARCH BOX ===== */
+/* 
+.top-nav .search-box {
+  width: 60%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f1f1f1;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 0 10px;
+}
+
+===== INPUT =====
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  height: 100%;
+  width: 100%;
+  font-size: 18px;
+  
+}
+
+===== BUTTON =====
+.search-box button {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  border: none;
+  background-color: transparent;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #3498db;
+  color: white;
+} */
+
+
+/* ===== CART SECTION ===== */
+/* .cart-box  {
+    width: 40px;
+    height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  color: #eeeeee;
+  cursor: pointer;
+  position: relative;
+}
+
+.cart-box span {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: #2b357c;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+}
+.nav  a{
+  text-decoration: none;
+  color: white;
+} */
+/* ===== BOTTOM NAV ===== */
+/* .bottom-nav {
+  width: 100%;
+  height: 39%;
+  background-color: rgb(38 , 45, 51);
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px ;
+  border-top: 1px solid #eee;
+}
+
+.bottom-nav li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bottom-nav li:hover {
+  color: #3498db;
+}
+
+@media(max-width:600px) {
+ .top-nav .search-box {
+    display: none; 
+    
+  }
+
+} */
+ /* ===== SEARCH BOX WITH DROPDOWN ===== */
+
+
+
+ /* ===== NAVBAR MAIN ===== */
+
+
+
+ .nav {
+  width: 100%;
+  height: 150px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.668);
+  background-color: rgb(25, 29, 33);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== TOP NAV ===== */
+.top-nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+/* ===== LOGO SECTION ===== */
+.logo {
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ebeff4;
+}
+
+.logo svg {
+  font-size: 28px;
+  color: #d9dbdc;
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  width: 60%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  background-color: #f1f1f1;
+  border-radius: 20px;
+  padding: 0 10px;
+  position: relative;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  height: 100%;
+  width: 100%;
+  font-size: 16px;
+}
+
+.search-box .search-icon {
+  font-size: 20px;
+  color: #333;
+  cursor: pointer;
+}
+
+/* ===== DROPDOWN RESULTS ===== */
+.search-results {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+
+.search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #000;
+  text-decoration: none;
+}
+
+.search-item:hover {
+  background-color: #f0f0f0;
+}
+
+.search-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ===== CART SECTION ===== */
+.cart-box {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  color: #eeeeee;
+  cursor: pointer;
+  position: relative;
+}
+
+.cart-box span {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background: #2b357c;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+}
+
+/* ===== NAV LINKS ===== */
+.nav a {
+  text-decoration: none;
+  color: white;
+}
+
+/* ===== BOTTOM NAV ===== */
+.bottom-nav {
+  width: 100%;
+  background-color: rgb(38, 45, 51);
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+}
+
+.bottom-nav li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bottom-nav li:hover {
+  color: #3498db;
+}
+
+/* ===== ADD BUTTON ===== */
+.search-item button {
+  margin-left: auto;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.add-btn:hover {
+  background-color: #2c80b4;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .search-box {
+    display: none; /* اخفي السيرش في الموبايل */
+  }
+
+  .bottom-nav {
+    gap: 15px;
+  }
+}
